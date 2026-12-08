@@ -1,0 +1,20 @@
+{
+  "name": "elizaos_plugin_shell",
+  "package": "elizaos-plugin-shell",
+  "version": "1.0.0",
+  "title": "مكتبة elizaos_plugin_shell — مكتبة elizaos_plugin_shell للغة APL للغة APL",
+  "description": "مكتبة elizaos_plugin_shell للغة APL. كلمات عربية للغة APL تلف حزمة elizaos_plugin_shell.",
+  "entry": "elizaos_plugin_shell_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "elizaos-plugin-shell"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "elizaos_plugin_shell"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-elizaos_plugin_shell"
+}
